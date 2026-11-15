@@ -1,0 +1,47 @@
+{
+  "baseline_commit": "8653a3d0465e444c33ac0d2a5b8a8d867dd78553",
+  "backup_branch": "backup/technician-embeds-before-speed-20261115",
+  "snapshot_sha256": "a7610d7f09e694cfc715b8841db3d6920652ca1419507c1ff1b0ed6180de2e1a",
+  "snapshot_restores_byte_for_byte": true,
+  "all_six_original_html_files_reconstructed_exactly": true,
+  "desktop_browser_text_and_controls_match": true,
+  "files": [
+    {
+      "path": "article/test-age-growth-20261113.html",
+      "exact_reconstruction": true,
+      "original_bytes": 27113631,
+      "optimized_html_bytes": 39240
+    },
+    {
+      "path": "article/test-parking-comparison-20261113.html",
+      "exact_reconstruction": true,
+      "original_bytes": 27113735,
+      "optimized_html_bytes": 39248
+    },
+    {
+      "path": "article/test-routine-routes-20261113.html",
+      "exact_reconstruction": true,
+      "original_bytes": 27113675,
+      "optimized_html_bytes": 39244
+    },
+    {
+      "path": "article/test-same-day-registration-20261113.html",
+      "exact_reconstruction": true,
+      "original_bytes": 27114949,
+      "optimized_html_bytes": 40557
+    },
+    {
+      "path": "article/test-walking-distance-20261113.html",
+      "exact_reconstruction": true,
+      "original_bytes": 27113675,
+      "optimized_html_bytes": 39246
+    },
+    {
+      "path": "article/test-youngest-voters-20261113.html",
+      "exact_reconstruction": true,
+      "original_bytes": 27113651,
+      "optimized_html_bytes": 39245
+    }
+  ]
+}
+
